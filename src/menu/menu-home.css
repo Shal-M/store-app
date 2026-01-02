@@ -1,0 +1,201 @@
+.app-container {
+  height: 100dvh; /* mobile safe */
+  display: flex;
+  flex-direction: column;
+  background: #f6f7f9;
+}
+
+.page-background{
+  margin-top: 56px;      
+  min-height: calc(100vh - 56px);
+  text-align: left;
+  align-items: flex-start; 
+  margin-left: 0px;
+}
+
+h2{
+  margin: 0px;
+}
+
+.top-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    flex-shrink: 0;
+    height: 64px;
+    padding: 0 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        135deg,
+        #1e3a8a,
+        #2563eb,
+        #60a5fa
+      );
+    border-bottom: 1px solid #eee;
+    z-index: 1000;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,.2) 
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 0px 0px 0px;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 9vh;
+    background: white;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 -2px 6px rgba(0,0,0,.08);
+}
+
+.arrow-icon{
+  margin-left: 10px;
+}
+
+.div-button-back{
+  display: flex;
+  align-items: center;
+}
+
+.button-back{
+  background-color: transparent;
+  color: white;
+  padding: 2px;
+  outline: none;
+  border: none;
+}
+
+.button-back:focus,
+.button-back:active {
+  outline: none;
+  box-shadow: none;
+}
+
+.profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 56px;
+  width: 200%;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  padding: 14px;
+  z-index: 1000;
+}
+
+.dropdown-item{
+  width: 100%;
+  text-align: start;
+  color: black;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  outline: none;
+  border: none;
+}
+
+.dropdown-text{
+  flex: 1;
+  text-align: start; /* TRUE center */
+  font-size: 18px;
+  padding-left: 20px;
+}
+.icon-placeholder {
+  width: 18px; /* same as icon */
+  height: 18px;
+}
+
+.dropdown-item:hover {
+  background-color: #A3999980;
+  border: none;
+  outline: none;
+}
+
+
+.button-profile{
+  background-color: #D5D0D080;
+  padding-left: 10px;
+  padding-bottom: 5px;
+}
+
+.profile {
+  position: relative;
+}
+
+.top-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: white ;
+}
+
+.role {
+  font-size: 12px;
+  color: #888;
+}
+
+.logout-btn {
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+  border: none;
+  background: #ffecec;
+  color: #ff4d4f;
+  font-size: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.content-product{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.title-page{
+  text-align: start;
+}
+.button-primer{
+  text-align: start;
+  color: black;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  outline: none;
+  border: none;
+  gap: 10px;
+  background: linear-gradient(
+        135deg,
+        #1e3a8a,
+        #2563eb,
+        #60a5fa
+      );
+  color: white;
+}
